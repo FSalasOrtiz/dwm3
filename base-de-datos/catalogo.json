@@ -1,0 +1,5 @@
+[
+ {"id":1,"name":"Cabernet Sauvignon","type":"Tinto","price":10990,"description":"Vino tinto de cuerpo y notas de fruta negra y especias.","pairing":"Carnes rojas, quesos maduros y platos de cocción lenta.","stock":24},
+ {"id":2,"name":"Merlot Reserva","type":"Tinto","price":8990,"description":"Suave y elegante, ideal para maridar carnes blancas y pastas.","pairing":"Pastas, carnes blancas y quesos suaves.","stock":18},
+ {"id":3,"name":"Chardonnay","type":"Blanco","price":9490,"description":"Blanco fresco con toques cítricos y de roble.","pairing":"Pescados, mariscos y ensaladas frescas.","stock":20}
+]

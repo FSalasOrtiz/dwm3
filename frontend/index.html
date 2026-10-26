@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="es-CL">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#171b18">
+<meta name="description" content="Viña Urbana. Explora nuestra selección de vinos boutique, arma tu carrito y registra tu pedido.">
+<title>Viña Urbana · Vinos boutique</title>
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/style.css">
+<script src="/assets/app.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Saltar al contenido</a>
+<header class="header">
+<a href="#inicio" class="wordmark" aria-label="Viña Urbana, inicio">Viña Urbana<span>Vinos boutique</span></a>
+<nav aria-label="Navegación principal">
+<a href="#catalogo">Los vinos</a><a href="#nosotros">Nuestra mirada</a><a href="#seguimiento">Tu pedido</a>
+</nav>
+<div class="header-actions"><button id="account-button" class="text-button" type="button">Mi cuenta</button><button id="cart-button" class="cart-button" type="button" aria-haspopup="dialog">Carrito <span id="cart-count">0</span></button></div>
+</header>
+<main id="main">
+<section id="inicio" class="hero">
+<div class="hero-copy"><h1>Vinos para<br>compartir.</h1><p>Vinos boutique para disfrutar a tu manera. Encuentra el próximo que llevarás a la mesa.</p><a class="button" href="#catalogo">Explorar los vinos <span aria-hidden="true">↗</span></a><p class="hero-note">Viña Urbana · Selección de vinos</p></div>
+<div class="wine-letter" aria-label="Carta de vinos Viña Urbana">
+<img class="brand-art" src="/assets/img/logo_vinaurbana.png" alt="Viña Urbana" width="536" height="308">
+<div class="letter-body"><h2>Una cepa para<br>cada encuentro.</h2><p>Tintos con carácter.<br>Blancos que refrescan.<br>El gusto de elegir.</p><a href="#catalogo" class="letter-link">Descubre la selección <span aria-hidden="true">↓</span></a></div>
+</div>
+</section>
+<section id="catalogo" class="catalog section">
+<div class="section-heading"><h2>La carta de vinos</h2><p>Tres etiquetas. Distintas formas de disfrutar.</p></div>
+<div class="catalog-controls"><div class="filters" role="group" aria-label="Tipo de vino"><button class="filter active" data-filter="Todos" aria-pressed="true">Todos</button><button class="filter" data-filter="Tinto" aria-pressed="false">Tintos</button><button class="filter" data-filter="Blanco" aria-pressed="false">Blancos</button></div><label class="search-label">Buscar vino<input id="search" type="search" placeholder="Nombre o cepa" autocomplete="off"></label><label>Ordenar<select id="sort"><option value="default">Selección de la casa</option><option value="asc">Menor precio</option><option value="desc">Mayor precio</option></select></label></div>
+<div id="products" class="products"></div><p id="catalog-status" role="status">Cargando la carta…</p>
+<p class="catalog-note">Precios en pesos chilenos. El stock y los datos iniciales son de demostración; las fotografías de las etiquetas están pendientes.</p>
+</section>
+<figure class="vineyard-figure"><img src="/assets/matetic.jpg" alt="Viñedos Matetic en Chile, fotografiados en blanco y negro" width="1920" height="1282" loading="lazy"><figcaption>Paisaje de la cultura del vino chileno. Fotografía de contexto: <a href="https://commons.wikimedia.org/w/index.php?curid=156678397" rel="noreferrer">Winniepix</a>, <a href="https://creativecommons.org/licenses/by/2.0/" rel="license noreferrer">CC BY 2.0</a>. No corresponde a una propiedad de Viña Urbana.</figcaption></figure>
+<section id="nosotros" class="about section"><h2>El vino se disfruta.<br>La elección, también.</h2><div><p>En Viña Urbana nos apasionan los vinos de autor con identidad propia y la cultura del vino chileno.</p><p>Por eso damos espacio a cada cepa: sus notas, sus maridajes y ese pequeño detalle que te ayuda a elegir. Sin complicaciones. Con ganas de compartir.</p><a href="#catalogo">Encuentra tu próxima botella <span aria-hidden="true">↗</span></a></div></section>
+<section id="seguimiento" class="tracking section"><div><h2>Tu pedido,<br>paso a paso.</h2><p>Consulta el estado con el código que recibiste al registrar tu pedido y el correo de la compra.</p></div><div><form id="tracking-form"><label>Código del pedido<input name="code" placeholder="VU-XXXXXXXXXXXX" required maxlength="30" autocomplete="off"></label><label>Correo de la compra<input name="email" type="email" required autocomplete="email" placeholder="tu@correo.cl"></label><button class="button" type="submit">Consultar pedido</button><p class="form-message" role="status"></p></form><div id="tracking-result"></div></div></section>
+<section class="faq section"><h2>Antes de elegir</h2><div class="faq-text"><p><strong>¿Cómo se confirma el pago?</strong> Esta versión registra pedidos pendientes de pago. Todavía no está conectada a una pasarela y no solicita datos de tarjeta.</p><p><strong>¿Cuánto cuesta el despacho?</strong> La cobertura, el costo y el plazo de entrega están por definir. El total del pedido incluye solo los productos y el despacho debe acordarse antes de pagar.</p><p><strong>¿Necesito una cuenta?</strong> Puedes registrar un pedido como invitado y consultar su estado con el código y correo. Con una cuenta también puedes ver tus pedidos en un solo lugar.</p><p><strong>¿Quién puede comprar?</strong> La venta de alcohol es solo para mayores de 18 años. Debes confirmar tu mayoría de edad al registrar el pedido.</p></div></section>
+<section class="newsletter section"><div><h2>Sigamos en contacto.</h2><p>Registra tu correo para las novedades de Viña Urbana.</p></div><form id="newsletter-form"><label>Tu correo<input name="email" type="email" placeholder="tu@correo.cl" required autocomplete="email"></label><label class="check"><input name="consent" type="checkbox" required> Acepto guardar mi correo para recibir novedades.</label><div class="inline-actions"><button class="button" type="submit">Registrarme</button><button class="text-button" type="button" id="unsubscribe">Dar de baja mi correo</button></div><p class="form-message" role="status"></p></form></section>
+</main>
+<footer><div class="footer-top"><p>Para la mesa.<br>Para compartir.</p><div><a href="#catalogo">Los vinos</a><a href="#seguimiento">Consultar pedido</a><button class="text-button" id="admin-button" type="button">Administración</button></div></div><div class="footer-name">Viña Urbana</div><div class="footer-bottom"><span>Vinos boutique · Solo mayores de 18 años.</span><span>Proyecto demostrativo · Sin cobros en línea.</span></div></footer>
+<dialog id="cart-dialog" class="drawer"><div class="dialog-header"><h2>Tu carrito</h2><button class="close" data-close aria-label="Cerrar carrito" type="button">×</button></div><div id="cart-content"></div></dialog>
+<dialog id="detail-dialog"><div class="dialog-header"><h2 id="detail-title">El vino</h2><button class="close" data-close aria-label="Cerrar detalle" type="button">×</button></div><div id="detail-content"></div></dialog>
+<dialog id="checkout-dialog"><div class="dialog-header"><h2>Registrar pedido</h2><button class="close" data-close aria-label="Cerrar formulario" type="button">×</button></div><p>El pedido quedará pendiente de pago. El despacho se acuerda aparte; no se realizarán cargos.</p><form id="checkout-form"><label>Nombre completo<input name="name" required minlength="2" maxlength="100" autocomplete="name"></label><label>Correo electrónico<input name="email" type="email" required maxlength="254" autocomplete="email"></label><label>Teléfono<input name="phone" type="tel" required minlength="8" maxlength="25" autocomplete="tel" placeholder="+56 9 1234 5678"></label><label>Dirección y comuna<textarea name="address" required minlength="8" maxlength="300" autocomplete="street-address" rows="2"></textarea></label><label class="check"><input name="adult" type="checkbox" required> Confirmo que soy mayor de 18 años.</label><label class="check"><input name="terms" type="checkbox" required> Entiendo que el pago y el costo de despacho están pendientes de acordar. Autorizo guardar estos datos para gestionar mi pedido.</label><p id="checkout-total"></p><button class="button" type="submit">Confirmar pedido pendiente de pago</button><p class="form-message" role="status"></p></form></dialog>
+<dialog id="account-dialog"><div class="dialog-header"><h2 id="account-title">Mi cuenta</h2><button class="close" data-close aria-label="Cerrar cuenta" type="button">×</button></div><div id="account-content"></div></dialog>
+<dialog id="confirmation-dialog"><div class="dialog-header"><h2>Pedido registrado</h2><button class="close" data-close aria-label="Cerrar confirmación" type="button">×</button></div><div id="confirmation-content"></div></dialog>
+<dialog id="admin-dialog" class="wide-dialog"><div class="dialog-header"><h2>Administración</h2><button class="close" data-close aria-label="Cerrar administración" type="button">×</button></div><div id="admin-content"></div></dialog>
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+<noscript><p class="noscript">Activa JavaScript para consultar el catálogo y gestionar pedidos.</p></noscript>
+</body>
+</html>
