@@ -32,3 +32,29 @@ Se conservan como advertencias la cantidad de tamaños tipográficos (incluye pr
 ## Límites de la comprobación
 
 No se ejecutaron cobros, correos, despacho real ni emisión tributaria: no están integrados. La vista móvil se verificó en Chrome con viewport de 390 px, no en un teléfono físico. La disponibilidad comercial y la revisión legal requieren datos del responsable de la tienda.
+
+## Ampliación de la cava · 26 octubre 2026
+
+- 21 pruebas de integración aprobadas: catálogo de 18 entradas, fotos locales, cuatro estilos, conservación de precio/stock al reiniciar y flujos transaccionales anteriores.
+- Navegador Chrome con base temporal: búsqueda, filtro de blancos, carrito, cantidades, persistencia, checkout, seguimiento, registro/login, permisos y administración, cambio de precio, cancelación, móvil 390 px, Escape, favoritos persistentes, stock, selector de maridajes y ficha técnica. Fotografías decodificadas correctamente y sin errores JavaScript.
+- Sintaxis JavaScript y `git diff --check` aprobados.
+- Dirección `page-is-the-object`, seed 682681264. Se conserva la marca; composición de carta verde y botellas, catálogo fotográfico, guía y journal. Se descarta el set fotográfico urbano sorteado porque el objeto de compra es la botella.
+- Primera revisión visual: se corrigieron filtros móviles demasiado estrechos, texto menor de 13 px y cuerpo de descripción de 14 px. Entradas CSS visibles por defecto y con reducción de movimiento.
+- Criterio visual final: diseño 8/10, usabilidad 8/10, creatividad 7/10, contenido 7/10; ponderado 7,7/10 (autoevaluación, no certificación). Límites: tres vinos originales sin fotografía, varios datos técnicos por confirmar y material comercial de referencia aún sin autorización para publicación comercial.
+- Se conservan más de cinco tamaños tipográficos porque catálogo, controles de compra, detalle y portada tienen funciones distintas. No hay vídeo: fotografía de producto y lectura estable son prioritarias en esta tienda.
+- Procedencias individuales de las 15 fotos: `frontend/assets/wines/credits.json`, enlazadas en catálogo/ficha. Fotografía de paisaje: Matetic, Winniepix, CC BY 2.0. Precios e inventario iniciales demostrativos; no se borró ni reinició la base existente.
+- Inspector final: 0 FAIL y 2 WARN a 1440, 768 y 390 px. Advertencias restantes: diversidad tipográfica y ausencia de vídeo, justificadas arriba. Capturas finales revisadas en `.taste-skill/after/`.
+
+## Corrección solicitada de imágenes y copy
+
+Se quitó la franja superior y se sustituyeron eslóganes por información concreta. Portada con una botella completa; categorías con foto separada del texto; catálogo con superficies blancas y proporciones estables, sin rotaciones, zoom de hover ni modos de mezcla. Revisión visual en escritorio, tablet y móvil. Comprobación en Chrome a 1440/768/390 px: 18 productos, fotografías decodificadas, object-fit contain, ninguna transformación ni desbordamiento; categorías, ficha y JavaScript sin errores. Se mantiene la dirección existente sin nuevos sorteos. Valoración interna tras la corrección: diseño 8, usabilidad 8, creatividad 7 y contenido 7 (7,7 ponderado); fotografías originales y datos comerciales pendientes según lo indicado antes.
+
+
+## Catálogo completo de 38 vinos
+
+Se sumaron 20 etiquetas distintas y se completaron las tres entradas sin fotografía con etiquetas identificadas. Todas tienen descripción, maridaje sugerido, precio y stock demostrativos, imagen local y procedencia. La migración de las tres entradas originales actualiza nombre y textos una sola vez, sin alterar identificador, precio, existencias ni las líneas de pedidos previos. El seed sigue siendo idempotente.
+
+22 pruebas de integración aprobadas, incluida la comprobación de las 38 imágenes y la conservación de precios/stock al actualizar las entradas originales.
+
+## Pie comercial
+Se trasladó el formulario de novedades al pie conservando registro, consentimiento y baja. Enlaces de ayuda abren la información correspondiente; Buscar un vino enfoca la búsqueda. Los datos de contacto, dirección y horarios son ficticios por solicitud del usuario y están identificados como demostrativos.

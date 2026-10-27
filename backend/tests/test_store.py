@@ -26,7 +26,12 @@ def admin_login(client):
 
 def test_catalog_and_assets(client):
     data=client.get('/api/products').json()
-    assert [p['price'] for p in data]==[10990,8990,9490]
+    assert [p['price'] for p in data[:3]]==[10990,8990,9490]
+    assert len(data)==38
+    assert {p['type'] for p in data}=={'Tinto','Blanco','Rosado','Espumante'}
+    for p in data:
+        assert p['description'] and p['pairing'] and p['stock']>=0
+        assert client.get(p['image']).status_code==200
     assert 'https://cdn.jsdelivr.net' in client.get('/docs').headers['content-security-policy']
     for url in ['/','/assets/style.css','/assets/app.js','/assets/switzer-regular.woff2','/assets/img/logo_vinaurbana.png']:
         assert client.get(url).status_code==200
@@ -132,3 +137,27 @@ def test_legacy_links_and_unknown_page(client):
     response=client.get('/B04_catalogo.html',follow_redirects=False)
     assert response.status_code==307 and response.headers['location']=='/#catalogo'
     assert client.get('/archivo-inexistente.html').status_code==404
+
+
+def test_seed_preserves_inventory_and_prices(client):
+    admin_login(client)
+    client.patch('/api/admin/products/4',json={'price':15000,'stock':3})
+    database.initialize()
+    product=next(p for p in client.get('/api/products').json() if p['id']==4)
+    assert product['price']==15000 and product['stock']==3
+    assert product['winery']=='Ventisquero'
+
+
+def test_original_labels_gain_images_without_resetting_data(client):
+    from app.database import ROOT
+    import json
+    catalog = json.loads((ROOT / 'base-de-datos/catalogo.json').read_text())
+    with database.connect() as db:
+        db.execute("UPDATE products SET name='Cabernet Sauvignon',price=12345,stock=7 WHERE id=1")
+    database.initialize()
+    original = next(p for p in client.get('/api/products').json() if p['id']==1)
+    assert original['name']==catalog[0]['name']
+    assert original['price']==12345 and original['stock']==7
+    assert original['image'] and client.get(original['image']).status_code==200
+    database.initialize()
+    assert len(client.get('/api/products').json())==38

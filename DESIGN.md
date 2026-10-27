@@ -46,7 +46,22 @@ La carta de vinos organiza la tienda: cada cepa tiene una entrada tipográfica c
 - Botones planos de esquinas rectas, mínimo 44 px de alto. Sin sombras, degradados ni adornos de tarjetas.
 
 ## Layout
-Catálogo de tres columnas en escritorio y una en móvil. Las imágenes se alojan localmente. La fotografía de las etiquetas es un pendiente explícito. El primer bloque usa el logo y una carta tipográfica. Una fotografía de contexto del paisaje chileno acompaña la sección cultural y se acredita explícitamente como ajena a la tienda. El diseño reduce el movimiento de la dirección sorteada por tratarse de una tienda que necesita lectura y controles estables.
+Catálogo de cuatro columnas en escritorio, tres en tamaños intermedios y dos en móvil. Las imágenes se alojan localmente. Las 38 etiquetas tienen fotografías comerciales locales con atribución por producto. El primer bloque contrapone una carta verde bosque a una composición de tres botellas. Una fotografía de contexto del paisaje chileno acompaña la sección cultural y se acredita explícitamente como ajena a la tienda. El diseño reduce el movimiento de la dirección sorteada por tratarse de una tienda que necesita lectura y controles estables.
 
 ## Components
 Filtros y búsquedas instantáneos. Carrito en panel lateral; detalle, cuenta, checkout y confirmación en diálogos nativos con foco y Escape. Transición de entrada de 180 ms; se desactiva con reducción de movimiento. Formularios con etiquetas visibles y errores próximos a su acción. Navegación por teclado, enlace para saltar al contenido, regiones de estado y controles con nombre accesible.
+
+## Cava ampliada
+Dirección `page-is-the-object`, seed 682681264: la carta de Viña Urbana se amplía en una cava editorial de etiquetas fotografiadas. Se conserva Switzer y verde bosque; papel neutro #f4f5f3. Categorías por estilo, favoritos persistentes, filtros combinados y selector de maridaje constituyen las interacciones centrales. El hero presenta botellas reales; se prescinde de vídeo para concentrar la atención en las etiquetas y reducir descargas. Movimiento de entrada visible por defecto y desactivado con reducción de movimiento.
+
+## Corrección de fotografía y textos
+La portada presenta una sola botella completa y su nombre, sin montajes de botellas rotadas. Categorías y productos usan superficies blancas, object-fit contain y encuadres consistentes; las imágenes no se tiñen mediante blend modes. Se retira la franja superior y se reemplazan eslóganes por textos concretos de navegación, catálogo, maridaje y conservación.
+
+## Pie de tienda
+Pie inspirado en la referencia proporcionada: banda de información de despacho, cuatro columnas de contacto, ubicación/horarios, ayuda y estado de pagos, más formulario de novedades e información legal desplegable. Fondo verde carbón, contraste claro y misma tipografía de la tienda. Contacto, dirección y horarios ficticios autorizados por el usuario; correo .example y número de muestra sin enlaces a terceros. No se presentan proveedores de pago como habilitados.
+
+## Logo suministrado por el usuario
+Se utiliza `frontend/assets/img/vina-urbana-logo.png` en encabezado, pie y favicon. Imagen original completa, proporciones conservadas y sin filtros de color ni recortes; tamaños adaptados a móvil.
+
+## Logo con transparencia
+La versión `vina-urbana-logo-transparent.png` elimina el fondo blanco con canal alfa real. Conserva el original como fuente. Encabezado con colores de marca y logo completo; pie oscuro con presentación monocromática clara para contraste, sin superficie rectangular detrás.

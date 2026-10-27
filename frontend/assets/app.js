@@ -32,21 +32,28 @@ function add(id) {
   if ((cart[id]||0) >= Math.min(p.stock,99)) {toast('Ya tienes el máximo disponible de este vino.');return;}
   cart[id]=(cart[id]||0)+1;saveCart();renderCart();toast(`${p.name} agregado al carrito.`);
 }
+let favorites = [];
+try { const stored = JSON.parse(localStorage.getItem('vina-favorites') || '[]'); if (Array.isArray(stored)) favorites=stored.filter(Number.isInteger); } catch {}
+function productImage(p, className='') { return p.image ? `<img class="${className}" src="${esc(p.image)}" alt="${esc(p.winery)} ${esc(p.name)} · ${esc(p.grape)}" loading="lazy" width="400" height="520">` : `<div class="original-label"><span>Viña Urbana</span><strong>${esc(p.name)}</strong><span>Selección original · Foto pendiente</span></div>`; }
 function renderProducts() {
-  const query = $('#search').value.toLocaleLowerCase('es').trim();
-  let shown = products.filter(p => (filter==='Todos'||p.type===filter) && `${p.name} ${p.type}`.toLocaleLowerCase('es').includes(query));
-  const sort = $('#sort').value; if (sort!=='default') shown.sort((a,b) => sort==='asc'?a.price-b.price:b.price-a.price);
-  $('#catalog-status').textContent = `${shown.length} ${shown.length===1?'vino disponible en la carta':'vinos en la carta'}`;
-  $('#products').innerHTML = shown.length ? shown.map(p=>`<article class="product"><div class="product-art"><strong>${esc(p.name)}</strong><span>${esc(p.type)} · Viña Urbana</span><small>Etiqueta por fotografiar</small></div><div class="product-info"><h3>${esc(p.name)}</h3><p>${esc(p.description)}</p><div class="product-bottom"><span class="price">${money(p.price)}</span><span class="stock">${p.stock ? `${p.stock} disponibles`:'Agotado'}</span></div><div class="product-actions"><button class="button" data-add="${p.id}" ${p.stock?'':'disabled'}>${p.stock?'Agregar al carrito':'Agotado'}</button><button class="text-button" data-detail="${p.id}" aria-label="Ver detalle de ${esc(p.name)}">Ver detalle</button></div></div></article>`).join('') : '<p>No encontramos vinos con esos filtros. Prueba otra búsqueda o selecciona Todos.</p>';
+  const query = $('#search').value.toLocaleLowerCase('es').trim(), region=$('#region').value, budget=$('#budget').value;
+  let shown = products.filter(p => (filter==='Todos'||p.type===filter) && `${p.name} ${p.type} ${p.winery} ${p.grape} ${p.region}`.toLocaleLowerCase('es').includes(query) && (!region||p.region===region) && (!budget||(budget==='premium'?p.price>30000:p.price<=Number(budget))) && (!$('#available').checked||p.stock>0) && (!$('#favorites-only').checked||favorites.includes(p.id)));
+  const sort = $('#sort').value;
+  if (sort!=='default') shown.sort((a,b) => sort==='asc'?a.price-b.price:b.price-a.price);
+  else shown.sort((a,b)=>Number(!!b.featured)-Number(!!a.featured) || Number(!!b.image)-Number(!!a.image) || a.id-b.id);
+  $('#catalog-status').textContent = `${shown.length} ${shown.length===1?'etiqueta':'etiquetas'} en tu selección`;
+  $('#products').innerHTML = shown.length ? shown.map(p=>`<article class="product"><div class="product-art"><button class="image-detail" data-detail="${p.id}" aria-label="Ver ${esc(p.name)}">${productImage(p)}</button><button class="favorite" data-favorite="${p.id}" aria-label="${favorites.includes(p.id)?'Quitar de':'Guardar en'} favoritos: ${esc(p.name)}" aria-pressed="${favorites.includes(p.id)}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1.1-1.1a5.5 5.5 0 0 0-7.8 7.8L12 21l8.8-8.6a5.5 5.5 0 0 0 0-7.8Z"/></svg></button>${p.stock===0?'<span class="sold-out">Agotado</span>':''}</div><div class="product-info"><p class="winery">${esc(p.winery)} · ${esc(p.type)}</p><h3><button class="name-detail" data-detail="${p.id}">${esc(p.name)}</button></h3><p class="grape">${esc(p.grape)} · ${esc(p.volume)}</p><p class="wine-description">${esc(p.description)}</p><div class="product-bottom"><span class="price">${money(p.price)}</span><span class="stock">${p.stock ? `${p.stock} en stock`:'Sin stock'}</span></div><div class="product-actions"><button class="button" data-add="${p.id}" ${p.stock?'':'disabled'}>${p.stock?'Agregar al carrito':'Agotado'}</button><button class="text-button" data-detail="${p.id}" aria-label="Ver ficha de ${esc(p.name)}">Ver ficha</button></div></div></article>`).join('') : '<div class="no-results"><h3>Una búsqueda, nuevas posibilidades.</h3><p>No hay etiquetas con esta combinación. Cambia los filtros o limpia la selección para ver toda la cava.</p></div>';
 }
-async function loadProducts() { products = await api('/products'); for (const id of Object.keys(cart)) if (!products.some(p=>p.id===Number(id))) delete cart[id]; saveCart(); renderProducts(); }
+async function loadProducts() { products = await api('/products'); for (const id of Object.keys(cart)) if (!products.some(p=>p.id===Number(id))) delete cart[id]; saveCart(); const selected=$('#region').value; $('#region').innerHTML='<option value="">Todos los valles</option>'+[...new Set(products.map(p=>p.region))].sort().map(r=>`<option value="${esc(r)}">${esc(r)}</option>`).join(''); $('#region').value=selected; renderProducts(); }
 $('#products').addEventListener('click',event=>{
   const addButton=event.target.closest('[data-add]'), detailButton=event.target.closest('[data-detail]');
+  const favoriteButton=event.target.closest('[data-favorite]');
+  if(favoriteButton) {const id=Number(favoriteButton.dataset.favorite);favorites=favorites.includes(id)?favorites.filter(x=>x!==id):[...favorites,id];try{localStorage.setItem('vina-favorites',JSON.stringify(favorites));}catch{toast('No se pudieron guardar tus favoritos.');}renderProducts();}
   if(addButton) add(Number(addButton.dataset.add));
   if(detailButton) {
     const p=products.find(p=>p.id===Number(detailButton.dataset.detail));
     $('#detail-title').textContent=p.name;
-    $('#detail-content').innerHTML=`<p>${esc(p.description)}</p><div class="detail-meta"><h3>A la mesa con…</h3><p>${esc(p.pairing)}</p></div><div class="product-bottom"><span class="price">${money(p.price)}</span><span>${p.stock} disponibles</span></div><p>Vino ${esc(p.type.toLowerCase())}. Información de origen, cosecha y volumen pendiente de confirmar.</p><button class="button" id="detail-add" ${p.stock?'':'disabled'}>Agregar al carrito</button>`;
+    $('#detail-content').innerHTML=`<div class="detail-layout"><div class="detail-image">${productImage(p)}</div><div><p class="winery">${esc(p.winery)}</p><p>${esc(p.description)}</p><dl class="wine-specs"><div><dt>Cepa</dt><dd>${esc(p.grape)}</dd></div><div><dt>Origen</dt><dd>${esc(p.region)}</dd></div><div><dt>Formato</dt><dd>${esc(p.volume)}</dd></div><div><dt>Servicio sugerido</dt><dd>${esc(p.temperature)}</dd></div></dl><div class="detail-meta"><h3>A la mesa con…</h3><p>${esc(p.pairing)}</p></div><div class="product-bottom"><span class="price">${money(p.price)}</span><span>${p.stock} en stock</span></div><button class="button" id="detail-add" ${p.stock?'':'disabled'}>Agregar al carrito</button><p class="small-note">Precio e inventario de demostración. Cosecha y graduación por confirmar.${p.source?` <a href="${esc(p.source)}" target="_blank" rel="noopener">Ficha de referencia y fotografía</a>.`:''} Maridaje y servicio: sugerencias editoriales.</p></div></div>`;
     $('#detail-add').onclick=()=>add(p.id);openDialog('#detail-dialog');
   }
 });
@@ -139,3 +146,25 @@ async function boot(){
   if(location.hash==='#administracion')openAdmin();
 }
 boot();
+
+function setCategory(category) {
+ filter=category;
+ $$('[data-filter]').forEach(b=>{b.classList.toggle('active',b.dataset.filter===category);b.setAttribute('aria-pressed',String(b.dataset.filter===category));});
+ renderProducts();
+}
+$$('[data-category]').forEach(a=>a.addEventListener('click',()=>{resetFilters();setCategory(a.dataset.category);}));
+['#region','#budget','#available','#favorites-only'].forEach(id=>$(id).addEventListener('change',renderProducts));
+function resetFilters(){ $('#search').value='';$('#region').value='';$('#budget').value='';$('#available').checked=false;$('#favorites-only').checked=false;$('#sort').value='default';setCategory('Todos'); }
+$('#reset-filters').addEventListener('click',resetFilters);
+$('#pairing-button').addEventListener('click',()=>{resetFilters();setCategory($('#pairing-choice').value);$('#available').checked=true;renderProducts();location.hash='catalogo';toast('Una selección para acompañar tu mesa.');});
+if(!matchMedia('(prefers-reduced-motion: reduce)').matches){
+ const observer=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add('reveal-in');observer.unobserve(entry.target);}}),{threshold:.12});
+ $$('.section-heading, .collection-links>a, .pairing>div, .journal>div, .about>*, .tracking>*, .newsletter>*').forEach(el=>observer.observe(el));
+}
+
+$$('[data-footer-info]').forEach(button=>button.addEventListener('click',()=>{
+ const detail=document.getElementById(button.dataset.footerInfo);
+ detail.open=true;detail.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth',block:'center'});
+ $('summary',detail).focus({preventScroll:true});
+}));
+$('#footer-search').addEventListener('click',()=>{setTimeout(()=>$('#search').focus({preventScroll:true}),0);});

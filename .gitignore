@@ -8,3 +8,5 @@ __pycache__/
 .taste-skill/before/
 .taste-skill/after/
 .taste-skill/assets-search.json
+
+.taste-skill/correction/

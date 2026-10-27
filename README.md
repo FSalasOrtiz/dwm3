@@ -123,3 +123,13 @@ No se mantienen los falsos mensajes de pago exitoso ni los contactos ficticios d
 Aplicación de las guías impeccable, emil-design-eng y design-taste-frontend. Dirección de carta impresa (`page-is-the-object`), con marca original, tipografía Switzer local y una interfaz sin dependencias frontend. Ver `DESIGN.md`, `PRODUCT.md` y `frontend/assets/FONTS.md` para decisiones y procedencia.
 
 El detalle de pruebas, comparación visual y excepciones del inspector está en [VALIDACION.md](VALIDACION.md).
+
+## Cava ampliada · octubre 2026
+
+El catálogo incluye 38 productos, todos con fotografía local. Se agregaron 20 etiquetas y se identificaron las tres entradas genéricas originales con vinos fotografiados. Ofrece tintos, blancos, rosados y espumantes, filtros combinables por estilo, origen, precio y existencias, búsqueda por viña/cepa/valle, favoritos persistentes, ficha técnica y un selector de maridajes. El journal incluye guías desplegables de servicio y conservación.
+
+Los metadatos editoriales se leen de `base-de-datos/catalogo.json`; SQLite conserva la autoridad sobre precio, stock y disponibilidad. El inicio inserta únicamente productos ausentes, conservando cambios administrativos, pedidos y existencias previas. No se debe borrar la base para actualizar el catálogo.
+
+**Contenido de demostración:** precios de referencia y existencias iniciales de ejemplo; no representan disponibilidad comercial real. Las recomendaciones de maridaje y servicio son editoriales. Cosechas, graduación y orígenes no confirmados se indican como pendientes. Las tres entradas originales ahora corresponden a Tributo Cabernet Sauvignon (Caliterra), Grey Merlot (Ventisquero) y Talinay Chardonnay (Tabalí); se conservan sus identificadores, precios y existencias. Las descripciones de pedidos anteriores no se modifican.
+
+**Fotografías:** 38 imágenes comerciales descargadas del catálogo público de El Mundo del Vino para esta demostración local. No se afirma licencia de redistribución ni afiliación. La procedencia individual está en `frontend/assets/wines/credits.json`, enlazada desde el catálogo y las fichas. Para una publicación comercial, sustituir por material propio/autorizado o conseguir autorización de sus titulares. La fotografía Matetic conserva su atribución CC BY 2.0 de Winniepix. Referencias de navegación y contenido: https://elmundodelvino.cl/ y https://cav.cl/.

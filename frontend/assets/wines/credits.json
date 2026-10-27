@@ -1,0 +1,268 @@
+[
+  {
+    "url": "https://cdn.shopify.com/s/files/1/0700/0214/7647/files/7808725400517_48a59a28-5fe8-442c-a704-cc9db3bf817d.jpg?width=800",
+    "path": "frontend/assets/wines/wine-4.jpg",
+    "source": "https://elmundodelvino.cl/products/queulat-single-vineyard-gran-reserva-carmenere-750-ml",
+    "title": "VENTISQUERO QUEULAT GRAN RVA CA 750 CC",
+    "rights": "Fotografía comercial de referencia; derechos de sus titulares. Uso demostrativo, sustituir o autorizar antes de publicar."
+  },
+  {
+    "url": "https://cdn.shopify.com/s/files/1/0700/0214/7647/files/Casa_Silva_Cool_Coast_Pinot_Noir_2048x2048_b3eb728d-cfcd-4caf-8dfb-a6f9591cbeb5.jpg?width=800",
+    "path": "frontend/assets/wines/wine-5.jpg",
+    "source": "https://elmundodelvino.cl/products/casa-silva-cool-coast-pinot-noir-750-cc",
+    "title": "CASA SILVA COOL COAST PINOT NOIR 750 CC",
+    "rights": "Fotografía comercial de referencia; derechos de sus titulares. Uso demostrativo, sustituir o autorizar antes de publicar."
+  },
+  {
+    "url": "https://cdn.shopify.com/s/files/1/0700/0214/7647/files/Casa_Silva_Microterroir_Carmenere_2048x2048_28547589-c744-4c40-8ded-ad86e2a92329.jpg?width=800",
+    "path": "frontend/assets/wines/wine-6.jpg",
+    "source": "https://elmundodelvino.cl/products/casa-silva-microterroir-carmenere",
+    "title": "CASA SILVA MICROTERROIR CARMENERE 750 CC",
+    "rights": "Fotografía comercial de referencia; derechos de sus titulares. Uso demostrativo, sustituir o autorizar antes de publicar."
+  },
+  {
+    "url": "https://cdn.shopify.com/s/files/1/0700/0214/7647/files/Casa_Silva_Altura_2048x2048_c44a54e2-1b7e-47c5-8465-01fb50d533bd.jpg?width=800",
+    "path": "frontend/assets/wines/wine-7.jpg",
+    "source": "https://elmundodelvino.cl/products/casa-silva-altura-red-blend-750-cc",
+    "title": "CASA SILVA ALTURA RED BLEND 750 CC",
+    "rights": "Fotografía comercial de referencia; derechos de sus titulares. Uso demostrativo, sustituir o autorizar antes de publicar."
+  },
+  {
+    "url": "https://cdn.shopify.com/s/files/1/0700/0214/7647/files/memorias_producto_2048x2048_af1e4747-a8d8-4fda-867f-4d27a32f2886.jpg?width=800",
+    "path": "frontend/assets/wines/wine-8.jpg",
+    "source": "https://elmundodelvino.cl/products/vina-el-principal-memorias-750-cc",
+    "title": "VIÑA EL PRINCIPAL |  MEMORIAS 750 CC",
+    "rights": "Fotografía comercial de referencia; derechos de sus titulares. Uso demostrativo, sustituir o autorizar antes de publicar."
+  },
+  {
+    "url": "https://cdn.shopify.com/s/files/1/0700/0214/7647/files/el_principal_andetelmo_2048x2048_cb162b2e-3dd0-45f6-a2fa-772d36e9d5d8.jpg?width=800",
+    "path": "frontend/assets/wines/wine-9.jpg",
+    "source": "https://elmundodelvino.cl/products/el-principal-cabernet-sauvignon",
+    "title": "VIÑA EL PRINCIPAL | EL PRINCIPAL CABERNET SAUVIGNON 750 CC",
+    "rights": "Fotografía comercial de referencia; derechos de sus titulares. Uso demostrativo, sustituir o autorizar antes de publicar."
+  },
+  {
+    "url": "https://cdn.shopify.com/s/files/1/0700/0214/7647/files/7808734201495.jpg?width=800",
+    "path": "frontend/assets/wines/wine-10.jpg",
+    "source": "https://elmundodelvino.cl/products/tabali-talinay-sauvignon-blanc-750-ml",
+    "title": "TABALI TALINAY SAUVIGNON BLANC 750 ML",
+    "rights": "Fotografía comercial de referencia; derechos de sus titulares. Uso demostrativo, sustituir o autorizar antes de publicar."
+  },
+  {
+    "url": "https://cdn.shopify.com/s/files/1/0700/0214/7647/files/7808725404195.jpg?width=800",
+    "path": "frontend/assets/wines/wine-11.jpg",
+    "source": "https://elmundodelvino.cl/products/kalfu-sumpai-premium-sauvignon-blanc-750-ml",
+    "title": "KALFU SUMPAI SAUVIGNON BLANC 750 ML",
+    "rights": "Fotografía comercial de referencia; derechos de sus titulares. Uso demostrativo, sustituir o autorizar antes de publicar."
+  },
+  {
+    "url": "https://cdn.shopify.com/s/files/1/0700/0214/7647/files/7804643980384.jpg?width=800",
+    "path": "frontend/assets/wines/wine-12.jpg",
+    "source": "https://elmundodelvino.cl/products/vik-la-piu-belle-rose-750-ml",
+    "title": "VIK LA PIU BELLE ROSE 750 ML",
+    "rights": "Fotografía comercial de referencia; derechos de sus titulares. Uso demostrativo, sustituir o autorizar antes de publicar."
+  },
+  {
+    "url": "https://cdn.shopify.com/s/files/1/0700/0214/7647/files/7804387001772_2f244fcc-c9f5-461b-b455-3ff58b988f19.jpg?width=800",
+    "path": "frontend/assets/wines/wine-13.jpg",
+    "source": "https://elmundodelvino.cl/products/lapostolle-le-rose",
+    "title": "LAPOSTOLLE LE ROSE 750 ML",
+    "rights": "Fotografía comercial de referencia; derechos de sus titulares. Uso demostrativo, sustituir o autorizar antes de publicar."
+  },
+  {
+    "url": "https://cdn.shopify.com/s/files/1/0700/0214/7647/files/Casa_Silva_Fervor_Extra_Brut_2048x2048_c9b821a1-2bee-478f-91dd-11a12dcf9b2d.jpg?width=800",
+    "path": "frontend/assets/wines/wine-14.jpg",
+    "source": "https://elmundodelvino.cl/products/casa-silva-fervor-lago-ranco",
+    "title": "CASA SILVA FERVOR LAGO RANCO EXTRA BRUT 750 CC",
+    "rights": "Fotografía comercial de referencia; derechos de sus titulares. Uso demostrativo, sustituir o autorizar antes de publicar."
+  },
+  {
+    "url": "https://cdn.shopify.com/s/files/1/0700/0214/7647/files/715126000260_9abe2d76-9142-42e1-ad2b-e140ba9aca16.jpg?width=800",
+    "path": "frontend/assets/wines/wine-15.jpg",
+    "source": "https://elmundodelvino.cl/products/montes-sparkling-angel-brut-750-ml",
+    "title": "MONTES SPARKLING ANGEL BRUT 750 ML",
+    "rights": "Fotografía comercial de referencia; derechos de sus titulares. Uso demostrativo, sustituir o autorizar antes de publicar."
+  },
+  {
+    "url": "https://cdn.shopify.com/s/files/1/0700/0214/7647/files/7804300150594_41fe69a8-b51a-4860-bf85-6c52bdb8906e.jpg?width=800",
+    "path": "frontend/assets/wines/wine-16.jpg",
+    "source": "https://elmundodelvino.cl/products/1865-select-vineyard-merlot-750-ml",
+    "title": "SAN PEDRO 1865 MERLOT 750 ML",
+    "rights": "Fotografía comercial de referencia; derechos de sus titulares. Uso demostrativo, sustituir o autorizar antes de publicar."
+  },
+  {
+    "url": "https://cdn.shopify.com/s/files/1/0700/0214/7647/files/8410113005793.jpg?width=800",
+    "path": "frontend/assets/wines/wine-17.jpg",
+    "source": "https://elmundodelvino.cl/products/miguel-torres-estelado-rose-750-ml",
+    "title": "MIGUEL TORRES ESTELADO ROSE  750 ML",
+    "rights": "Fotografía comercial de referencia; derechos de sus titulares. Uso demostrativo, sustituir o autorizar antes de publicar."
+  },
+  {
+    "url": "https://cdn.shopify.com/s/files/1/0700/0214/7647/files/7808766500498.jpg?width=800",
+    "path": "frontend/assets/wines/wine-18.jpg",
+    "source": "https://elmundodelvino.cl/products/tres-palacios-gran-reserva-rose",
+    "title": "TRES PALACIOS GRAN RESERVA ROSE 750 ML",
+    "rights": "Fotografía comercial de referencia; derechos de sus titulares. Uso demostrativo, sustituir o autorizar antes de publicar."
+  },
+  {
+    "url": "https://cdn.shopify.com/s/files/1/0700/0214/7647/files/7809636300675.jpg?width=800",
+    "path": "frontend/assets/wines/wine-1.jpg",
+    "source": "https://elmundodelvino.cl/products/caliterra-tributo-cabernet-sauvignon-750-ml",
+    "title": "CALITERRA TRIBUTO CS 750 CC",
+    "rights": "Fotografía comercial de referencia; derechos de sus titulares. Uso demostrativo, sustituir o autorizar antes de publicar."
+  },
+  {
+    "url": "https://cdn.shopify.com/s/files/1/0700/0214/7647/files/7808725401224.jpg?width=800",
+    "path": "frontend/assets/wines/wine-2.jpg",
+    "source": "https://elmundodelvino.cl/products/grey-single-block-merlot-750-ml",
+    "title": "VENTISQUERO GREY MERLOT 750 ML",
+    "rights": "Fotografía comercial de referencia; derechos de sus titulares. Uso demostrativo, sustituir o autorizar antes de publicar."
+  },
+  {
+    "url": "https://cdn.shopify.com/s/files/1/0700/0214/7647/files/7808734201198_873b4657-e095-41ca-81a3-4a960513dce2.jpg?width=800",
+    "path": "frontend/assets/wines/wine-3.jpg",
+    "source": "https://elmundodelvino.cl/products/tabali-talinay-chardonnay-750-ml",
+    "title": "TABALI TALINAY CH 750 CC",
+    "rights": "Fotografía comercial de referencia; derechos de sus titulares. Uso demostrativo, sustituir o autorizar antes de publicar."
+  },
+  {
+    "url": "https://cdn.shopify.com/s/files/1/0700/0214/7647/files/Casa_Silva_S7_Carmenere_2048x2048_b8b0308b-f3f3-4208-afe2-7032ad973c6f.jpg?width=800",
+    "path": "frontend/assets/wines/wine-19.jpg",
+    "source": "https://elmundodelvino.cl/products/casa-silva-s7-single-block-carmenere-los-lingue-750-cc",
+    "title": "CASA SILVA S7 SINGLE BLOCK CARMENERE LOS LINGUE 750 CC",
+    "rights": "Fotografía comercial de referencia; derechos de sus titulares. Uso demostrativo, sustituir o autorizar antes de publicar."
+  },
+  {
+    "url": "https://cdn.shopify.com/s/files/1/0700/0214/7647/files/Casa_Silva_S38_Cabernet_Sauvignon_2048x2048_32f51221-4f53-4209-8c90-c545a23d39d4.jpg?width=800",
+    "path": "frontend/assets/wines/wine-20.jpg",
+    "source": "https://elmundodelvino.cl/products/casa-silva-s7-single-block-carmenere-los-lingue-750-cc-copy",
+    "title": "CASA SILVA S38 SINGLE BLOCK CABERNET SAUVIGNON 750 CC",
+    "rights": "Fotografía comercial de referencia; derechos de sus titulares. Uso demostrativo, sustituir o autorizar antes de publicar."
+  },
+  {
+    "url": "https://cdn.shopify.com/s/files/1/0700/0214/7647/files/7804340909053_5d235525-4ee4-44bb-9a21-1ab225a06235.jpg?width=800",
+    "path": "frontend/assets/wines/wine-21.jpg",
+    "source": "https://elmundodelvino.cl/products/tarapaca-gran-reserva-cabernet-sauvignon-750-ml",
+    "title": "TARAPACA GRAN RESERVA CS 750 CC",
+    "rights": "Fotografía comercial de referencia; derechos de sus titulares. Uso demostrativo, sustituir o autorizar antes de publicar."
+  },
+  {
+    "url": "https://cdn.shopify.com/s/files/1/0700/0214/7647/files/7804304105446_d8cfe4be-ef47-4584-9b52-f4dbc6531d3e.jpg?width=800",
+    "path": "frontend/assets/wines/wine-22.jpg",
+    "source": "https://elmundodelvino.cl/products/arboleda-carmenere-premium-750-ml",
+    "title": "ARBOLEDA CA 750 CC",
+    "rights": "Fotografía comercial de referencia; derechos de sus titulares. Uso demostrativo, sustituir o autorizar antes de publicar."
+  },
+  {
+    "url": "https://cdn.shopify.com/s/files/1/0700/0214/7647/files/LEYDA_LOT_21_PN.png?width=800",
+    "path": "frontend/assets/wines/wine-23.png",
+    "source": "https://elmundodelvino.cl/products/leyda-lot-21-pn-750-ml",
+    "title": "LEYDA LOT 21 PINOT NOIR 750 ML",
+    "rights": "Fotografía comercial de referencia; derechos de sus titulares. Uso demostrativo, sustituir o autorizar antes de publicar."
+  },
+  {
+    "url": "https://cdn.shopify.com/s/files/1/0700/0214/7647/files/7808734201204.jpg?width=800",
+    "path": "frontend/assets/wines/wine-24.jpg",
+    "source": "https://elmundodelvino.cl/products/tabali-talinay-pinot-noir-750-ml",
+    "title": "TABALI TALINAY PINOT NOIR 750 ML",
+    "rights": "Fotografía comercial de referencia; derechos de sus titulares. Uso demostrativo, sustituir o autorizar antes de publicar."
+  },
+  {
+    "url": "https://cdn.shopify.com/s/files/1/0700/0214/7647/files/8410113006455_0527d02f-8b47-444a-a4b6-f08507664d75.jpg?width=800",
+    "path": "frontend/assets/wines/wine-25.jpg",
+    "source": "https://elmundodelvino.cl/products/miguel-torres-cordillera-carmenere-750-ml",
+    "title": "MIGUEL TORRES CORDILLERA CA 750 CC",
+    "rights": "Fotografía comercial de referencia; derechos de sus titulares. Uso demostrativo, sustituir o autorizar antes de publicar."
+  },
+  {
+    "url": "https://cdn.shopify.com/s/files/1/0700/0214/7647/files/7804673980026_7ea6e9b1-c17a-44f8-90d7-224a39e51cdf.jpg?width=800",
+    "path": "frontend/assets/wines/wine-26.jpg",
+    "source": "https://elmundodelvino.cl/products/dagaz-itatino-cinsaul-2018-750-ml",
+    "title": "DAGAZ ITATINO CINSAUL 750 CC",
+    "rights": "Fotografía comercial de referencia; derechos de sus titulares. Uso demostrativo, sustituir o autorizar antes de publicar."
+  },
+  {
+    "url": "https://cdn.shopify.com/s/files/1/0700/0214/7647/files/7804304001366_97e34763-411c-402c-810d-c7d34d22bd6b.jpg?width=800",
+    "path": "frontend/assets/wines/wine-27.jpg",
+    "source": "https://elmundodelvino.cl/products/errazuriz-aconcagua-costa-chardonnay-sv-750-ml",
+    "title": "ERRAZURIZ ACONCAGUA COSTA CH 750 CC",
+    "rights": "Fotografía comercial de referencia; derechos de sus titulares. Uso demostrativo, sustituir o autorizar antes de publicar."
+  },
+  {
+    "url": "https://cdn.shopify.com/s/files/1/0700/0214/7647/files/7808725404225_c5604c34-165f-41d5-b946-b5b79cf416cd.jpg?width=800",
+    "path": "frontend/assets/wines/wine-28.jpg",
+    "source": "https://elmundodelvino.cl/products/kalfu-kuda-gran-reserva-unoaked-chardonnay-750-ml",
+    "title": "VENTISQUERO KALFU KUDA GN RVA CH 750 CC",
+    "rights": "Fotografía comercial de referencia; derechos de sus titulares. Uso demostrativo, sustituir o autorizar antes de publicar."
+  },
+  {
+    "url": "https://cdn.shopify.com/s/files/1/0700/0214/7647/files/7804672350035_c6c70111-a287-4a08-8d5a-44c58278a58e.jpg?width=800",
+    "path": "frontend/assets/wines/wine-29.jpg",
+    "source": "https://elmundodelvino.cl/products/los-parientes-chardonnay-750-ml",
+    "title": "BAETTIG LOS PARIENTES CH 750 CC",
+    "rights": "Fotografía comercial de referencia; derechos de sus titulares. Uso demostrativo, sustituir o autorizar antes de publicar."
+  },
+  {
+    "url": "https://cdn.shopify.com/s/files/1/0700/0214/7647/files/7808725403914_c4dbeb4e-3133-4de2-9dbd-43b3075f0cfc.jpg?width=800",
+    "path": "frontend/assets/wines/wine-30.jpg",
+    "source": "https://elmundodelvino.cl/products/tara-super-premium-chardonnay-750-ml",
+    "title": "VENTISQUERO TARA CH 750 CC",
+    "rights": "Fotografía comercial de referencia; derechos de sus titulares. Uso demostrativo, sustituir o autorizar antes de publicar."
+  },
+  {
+    "url": "https://cdn.shopify.com/s/files/1/0700/0214/7647/files/7808725402948_cd548f20-5fcd-4e94-bd8a-7edc5d84b977.jpg?width=800",
+    "path": "frontend/assets/wines/wine-31.jpg",
+    "source": "https://elmundodelvino.cl/products/grey-single-block-chardonnay-750-ml",
+    "title": "VENTISQUERO GREY SINGLE BLOCK CH 750 CC",
+    "rights": "Fotografía comercial de referencia; derechos de sus titulares. Uso demostrativo, sustituir o autorizar antes de publicar."
+  },
+  {
+    "url": "https://cdn.shopify.com/s/files/1/0700/0214/7647/files/7808725401422.jpg?width=800",
+    "path": "frontend/assets/wines/wine-32.jpg",
+    "source": "https://elmundodelvino.cl/products/queulat-single-vineyard-gran-reserva-sauvignon-blanc-750-ml",
+    "title": "VENTISQUERO GRAN RESERVA QUEULAT SAUVIGNON BLANC 750 ML",
+    "rights": "Fotografía comercial de referencia; derechos de sus titulares. Uso demostrativo, sustituir o autorizar antes de publicar."
+  },
+  {
+    "url": "https://cdn.shopify.com/s/files/1/0700/0214/7647/files/7804320746166_b2373b90-3f9a-468b-9096-85b65221e793.jpg?width=800",
+    "path": "frontend/assets/wines/wine-33.jpg",
+    "source": "https://elmundodelvino.cl/products/marques-de-casa-concha-rose-750-ml",
+    "title": "MARQUES DE CASA CONCHA ROSE 750 ML",
+    "rights": "Fotografía comercial de referencia; derechos de sus titulares. Uso demostrativo, sustituir o autorizar antes de publicar."
+  },
+  {
+    "url": "https://cdn.shopify.com/s/files/1/0700/0214/7647/products/7804602381443.jpg?width=800",
+    "path": "frontend/assets/wines/wine-34.jpg",
+    "source": "https://elmundodelvino.cl/products/vinamar-brut-nature-750-ml",
+    "title": "VIÑAMAR BRUT NATURE 750 ML",
+    "rights": "Fotografía comercial de referencia; derechos de sus titulares. Uso demostrativo, sustituir o autorizar antes de publicar."
+  },
+  {
+    "url": "https://cdn.shopify.com/s/files/1/0700/0214/7647/files/7808734201457.jpg?width=800",
+    "path": "frontend/assets/wines/wine-35.jpg",
+    "source": "https://elmundodelvino.cl/products/leyda-extra-brut-mt-750-ml",
+    "title": "LEYDA EXTRA BRUT METODO TRADICIONAL 750 ML",
+    "rights": "Fotografía comercial de referencia; derechos de sus titulares. Uso demostrativo, sustituir o autorizar antes de publicar."
+  },
+  {
+    "url": "https://cdn.shopify.com/s/files/1/0700/0214/7647/files/8410113006493_0cb55e42-7a76-4a97-82e4-23ee9f5d291a.jpg?width=800",
+    "path": "frontend/assets/wines/wine-36.jpg",
+    "source": "https://elmundodelvino.cl/products/miguel-torres-cordillera-brut-pinot-noir-cm-750-ml",
+    "title": "MIGUEL TORRES CORDILLERA BRUT 750 ML",
+    "rights": "Fotografía comercial de referencia; derechos de sus titulares. Uso demostrativo, sustituir o autorizar antes de publicar."
+  },
+  {
+    "url": "https://cdn.shopify.com/s/files/1/0700/0214/7647/files/7802180003238_dff7b67f-25d6-4a01-b568-567c05a3f548.jpg?width=800",
+    "path": "frontend/assets/wines/wine-37.jpg",
+    "source": "https://elmundodelvino.cl/products/caballo-loco-gran-cru-brut-nature-750-ml",
+    "title": "CABALLO LOCO GRAN CRU BRUT NATURE 750 ML",
+    "rights": "Fotografía comercial de referencia; derechos de sus titulares. Uso demostrativo, sustituir o autorizar antes de publicar."
+  },
+  {
+    "url": "https://cdn.shopify.com/s/files/1/0700/0214/7647/files/7802180003214.jpg?width=800",
+    "path": "frontend/assets/wines/wine-38.jpg",
+    "source": "https://elmundodelvino.cl/products/espumante-valdivieso-limited-extra-brut-750-ml",
+    "title": "ESPUMANTE VALDIVIESO LIMITED EXTRA BRUT 750 ML",
+    "rights": "Fotografía comercial de referencia; derechos de sus titulares. Uso demostrativo, sustituir o autorizar antes de publicar."
+  }
+]

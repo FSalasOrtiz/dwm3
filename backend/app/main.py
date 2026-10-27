@@ -14,7 +14,7 @@ from fastapi import FastAPI, HTTPException, Request, Response, Depends
 from fastapi.responses import FileResponse, RedirectResponse
 from fastapi.staticfiles import StaticFiles
 from pydantic import BaseModel, Field, field_validator, ConfigDict
-from app.database import ROOT, connect, initialize
+from app.database import ROOT, connect, initialize, catalog_metadata
 
 COOKIE = 'vina_session'
 
@@ -133,7 +133,8 @@ def health():
 @app.get('/api/products')
 def products():
     with connect() as db:
-        return [dict(row) for row in db.execute('SELECT * FROM products WHERE active=1 ORDER BY id')]
+        metadata = catalog_metadata()
+        return [{**metadata.get(row['id'], {}), **dict(row)} for row in db.execute('SELECT * FROM products WHERE active=1 ORDER BY id')]
 
 @app.post('/api/auth/register', status_code=201)
 def register(data: Register):
